@@ -12,21 +12,22 @@
     <style id="loader-style">
       #gyroclash-loader {
         position: fixed; inset: 0; display: grid; align-content: center; justify-items: center; gap: 14px;
-        padding: 16px 24px; font-family: system-ui, sans-serif; text-align: center; color: #eef3f7;
-        background: radial-gradient(120% 50% at 50% -10%, #1d4a6e55, transparent 60%), radial-gradient(90% 60% at 50% 110%, #0c2340, transparent 70%), #07111d;
+        padding: 16px 24px; font-family: system-ui, sans-serif; text-align: center; color: #fff4d6;
+        background: radial-gradient(90% 60% at 50% 0, #1b4fa8, transparent 70%), linear-gradient(#0a1c46, #050c14);
       }
-      #gyroclash-loader h1 { margin: 0; font: 400 clamp(30px, 10vw, 44px)/1.1 system-ui, sans-serif; letter-spacing: .04em; color: #f6d98f; }
-      #gyroclash-loader progress { width: min(78%, 320px); height: 8px; appearance: none; -webkit-appearance: none; border: 0; border-radius: 999px; background: #1c3d59; overflow: hidden; }
-      #gyroclash-loader progress::-webkit-progress-bar { background: #1c3d59; }
-      #gyroclash-loader progress::-webkit-progress-value { background: #f6d98f; border-radius: 999px; }
-      #gyroclash-loader progress::-moz-progress-bar { background: #f6d98f; border-radius: 999px; }
-      #gyroclash-loader p { margin: 0; max-width: 34ch; font-size: 14px; color: #a9bccb; }
-      #gyroclash-loader button { min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; font: 800 16px/1 system-ui, sans-serif; color: #1d1406; background: linear-gradient(180deg, #f6d98f, #d9a948 55%, #a8792a); }
-      #gyroclash-loader #loader-scan { color: #f6d98f; background: transparent; border: 2px solid #f6d98f; }
+      #gyroclash-loader :is(h1, p) { margin: 0; -webkit-text-stroke: .18em #050c14; paint-order: stroke fill; }
+      #gyroclash-loader h1 { font: italic 900 clamp(40px, 13vmin, 72px)/1.1 system-ui, sans-serif; color: #ff8a1e; }
+      #gyroclash-loader progress { box-sizing: border-box; width: min(76vw, 520px); height: 22px; appearance: none; -webkit-appearance: none; border: 4px solid #050c14; border-radius: 0; background: #050c14cc; overflow: hidden; }
+      #gyroclash-loader progress::-webkit-progress-bar { background: none; }
+      #gyroclash-loader progress::-webkit-progress-value { background: linear-gradient(#ffe27a, #f3a52b); }
+      #gyroclash-loader progress::-moz-progress-bar { background: linear-gradient(#ffe27a, #f3a52b); }
+      #gyroclash-loader p { max-width: 34ch; font: italic 900 clamp(17px, 4.6vmin, 24px)/1.25 system-ui, sans-serif; text-wrap: balance; }
+      #gyroclash-loader button { min-height: 56px; min-width: min(64vw, 260px); padding: 0 24px; border: 4px solid #050c14; border-radius: 12px; font: 900 22px/1 system-ui, sans-serif; color: #fff; -webkit-text-stroke: .18em #050c14; paint-order: stroke fill; background: linear-gradient(#ffe27a, #f3a52b); box-shadow: inset 0 0 0 2px #fff4d6; }
+      #gyroclash-loader #loader-scan { background: #0c2236; }
       #gyroclash-loader video { width: min(78vw, 320px, 48vh); aspect-ratio: 1; object-fit: cover; border-radius: 16px; background: #000; }
       #gyroclash-loader [hidden] { display: none; }
     </style>
-    <script type="module" crossorigin src="./assets/loader-BFrNdtVj.js"></script>
+    <script type="module" crossorigin src="./assets/loader--isLCOcG.js"></script>
     <link rel="manifest" href="./manifest.webmanifest">
     <link rel="apple-touch-icon" href="./apple-touch-icon.png">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -42,6 +43,6 @@
       <p role="status" aria-live="polite">Conectando con el juego…</p>
       <button id="loader-retry" type="button" hidden>Reintentar</button>
       <button id="loader-scan" type="button" hidden>Escanear QR</button>
-    </main>
+    </main>
   </body>
 </html>
